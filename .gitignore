@@ -1,6 +1,4 @@
 /.idea
-/.vscode
-/.env
 /storage/logs
 /vendor
 /storage/app/public
@@ -10,3 +8,8 @@
 /public/upload
 /*.zip
 /storage/framework
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
+node_modules
